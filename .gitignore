@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment (keep .env.example, never commit real .env)
+.env
+.env.local
+.env.*.local
+
+# Build output
+client/dist/
+dist/
+build/
+
+# Logs and cache
+*.log
+npm-debug.log*
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
